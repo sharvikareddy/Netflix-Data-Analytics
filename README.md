@@ -36,6 +36,46 @@ Netflix-Data-Analytics/
 
 
 
+\## 📈 Visualizations
+
+
+
+\### Movies vs TV Shows
+
+!\[Movies vs TV Shows](images/movies\_vs\_tvshows.png)
+
+
+
+\### Top 10 Countries
+
+!\[Top 10 Countries](images/top\_countries.png)
+
+
+
+\### Content Added Per Year
+
+!\[Content Per Year](images/content\_per\_year.png)
+
+
+
+\### Content Growth Over Years
+
+!\[Content Growth](images/content\_growth.png)
+
+
+
+\### Ratings Distribution
+
+!\[Ratings](images/ratings.png)
+
+
+
+\### Top 10 Genres
+
+!\[Top Genres](images/top\_genres.png)
+
+
+
 \## 🔍 Key Insights
 
 \- Netflix has \~69% Movies and \~31% TV Shows
